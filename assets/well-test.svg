@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="326" viewBox="0 0 1032 326" role="img" aria-labelledby="title desc">
+<title id="title">Well-test review • Synthetic data</title>
+<desc id="desc">Each method flags 10 tests. Mean number of changed records flagged in 50 runs. Raw readings with Isolation Forest, 5.08. Inflow residuals with Isolation Forest, 8.10. Absolute inflow residuals, 8.72.</desc>
+<rect width="100%" height="100%" rx="16" fill="#0d1e30"/>
+<g font-family="Arial, 'Liberation Sans', sans-serif">
+<text x="31" y="40" fill="#fff7e8" font-size="22" font-weight="600" >Oil rate (STB/d)</text>
+<path d="M297 26.5l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<text x="311" y="40" fill="#ffac74" font-size="20" font-weight="500" >Swapped rate</text>
+<path d="M88 241L477 241" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="74" y="247" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="end">0</text>
+<path d="M88 187.46L477 187.46" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="74" y="193.46" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="end">200</text>
+<path d="M88 133.92L477 133.92" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="74" y="139.92" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="end">400</text>
+<path d="M88 80.38L477 80.38" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="74" y="86.38" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="end">600</text>
+<path d="M88 241L88 67" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="88" y="265" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M185.25 241L185.25 67" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="185.25" y="265" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="middle">300</text>
+<path d="M282.5 241L282.5 67" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="282.5" y="265" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="middle">500</text>
+<path d="M379.75 241L379.75 67" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="379.75" y="265" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="middle">700</text>
+<path d="M477 241L477 67" fill="none" stroke="#2c4152" stroke-width="1"/>
+<text x="477" y="265" fill="#bfd1df" font-size="17" font-weight="400" text-anchor="middle">900</text>
+<text x="280" y="298" fill="#bfd1df" font-size="19" font-weight="500" text-anchor="middle">Drawdown (psi)</text>
+<path d="M88 223.58L477 84.24" fill="none" stroke="#74e9da" stroke-width="2"/>
+<circle cx="193.24" cy="178.11" r="3.5" fill="#80b7c9"/>
+<circle cx="229.67" cy="164.56" r="3.5" fill="#80b7c9"/>
+<circle cx="210.32" cy="179.55" r="3.5" fill="#80b7c9"/>
+<circle cx="149.31" cy="201.02" r="3.5" fill="#80b7c9"/>
+<circle cx="145.49" cy="198.71" r="3.5" fill="#80b7c9"/>
+<circle cx="452.15" cy="96.69" r="3.5" fill="#80b7c9"/>
+<circle cx="258.34" cy="161.31" r="3.5" fill="#80b7c9"/>
+<circle cx="237.11" cy="170.35" r="3.5" fill="#80b7c9"/>
+<circle cx="371.85" cy="120.77" r="3.5" fill="#80b7c9"/>
+<circle cx="303.11" cy="149.97" r="3.5" fill="#80b7c9"/>
+<circle cx="452.16" cy="99.67" r="3.5" fill="#80b7c9"/>
+<circle cx="391.54" cy="123.31" r="3.5" fill="#80b7c9"/>
+<circle cx="274.47" cy="161.36" r="3.5" fill="#80b7c9"/>
+<circle cx="234.4" cy="173.05" r="3.5" fill="#80b7c9"/>
+<circle cx="471.8" cy="87.44" r="3.5" fill="#80b7c9"/>
+<circle cx="367.21" cy="115.91" r="3.5" fill="#80b7c9"/>
+<circle cx="458.01" cy="86.75" r="3.5" fill="#80b7c9"/>
+<circle cx="134.09" cy="210.97" r="3.5" fill="#80b7c9"/>
+<circle cx="418.86" cy="103.81" r="3.5" fill="#80b7c9"/>
+<circle cx="335.82" cy="136.55" r="3.5" fill="#80b7c9"/>
+<circle cx="135.43" cy="207.77" r="3.5" fill="#80b7c9"/>
+<circle cx="316.83" cy="140.97" r="3.5" fill="#80b7c9"/>
+<circle cx="354.89" cy="125.61" r="3.5" fill="#80b7c9"/>
+<circle cx="92.79" cy="223.25" r="3.5" fill="#80b7c9"/>
+<circle cx="264.73" cy="156.09" r="3.5" fill="#80b7c9"/>
+<circle cx="409.08" cy="113.29" r="3.5" fill="#80b7c9"/>
+<circle cx="202.89" cy="182.46" r="3.5" fill="#80b7c9"/>
+<circle cx="266.38" cy="149.34" r="3.5" fill="#80b7c9"/>
+<circle cx="260.06" cy="161.13" r="3.5" fill="#80b7c9"/>
+<circle cx="205.45" cy="175.82" r="3.5" fill="#80b7c9"/>
+<circle cx="391.92" cy="112.51" r="3.5" fill="#80b7c9"/>
+<circle cx="131.02" cy="208.43" r="3.5" fill="#80b7c9"/>
+<circle cx="475.85" cy="85.5" r="3.5" fill="#80b7c9"/>
+<circle cx="430.01" cy="104.35" r="3.5" fill="#80b7c9"/>
+<circle cx="413.55" cy="110.52" r="3.5" fill="#80b7c9"/>
+<circle cx="129.4" cy="206.11" r="3.5" fill="#80b7c9"/>
+<circle cx="476.65" cy="80.17" r="3.5" fill="#80b7c9"/>
+<circle cx="346.95" cy="129.46" r="3.5" fill="#80b7c9"/>
+<circle cx="340.9" cy="134.25" r="3.5" fill="#80b7c9"/>
+<circle cx="436.95" cy="99.97" r="3.5" fill="#80b7c9"/>
+<circle cx="99.28" cy="215.81" r="3.5" fill="#80b7c9"/>
+<circle cx="181.68" cy="197.43" r="3.5" fill="#80b7c9"/>
+<circle cx="143.64" cy="205.04" r="3.5" fill="#80b7c9"/>
+<circle cx="390.16" cy="123.47" r="3.5" fill="#80b7c9"/>
+<circle cx="165.1" cy="202.01" r="3.5" fill="#80b7c9"/>
+<circle cx="343.29" cy="128.65" r="3.5" fill="#80b7c9"/>
+<circle cx="102.07" cy="221.46" r="3.5" fill="#80b7c9"/>
+<circle cx="90.11" cy="228.88" r="3.5" fill="#80b7c9"/>
+<circle cx="108.09" cy="228.31" r="3.5" fill="#80b7c9"/>
+<circle cx="323.7" cy="141.44" r="3.5" fill="#80b7c9"/>
+<circle cx="399.78" cy="102.31" r="3.5" fill="#80b7c9"/>
+<circle cx="180.8" cy="188.65" r="3.5" fill="#80b7c9"/>
+<circle cx="418.42" cy="107.61" r="3.5" fill="#80b7c9"/>
+<circle cx="110.26" cy="213.77" r="3.5" fill="#80b7c9"/>
+<circle cx="448.91" cy="95.64" r="3.5" fill="#80b7c9"/>
+<circle cx="388.35" cy="115.72" r="3.5" fill="#80b7c9"/>
+<circle cx="359.57" cy="126.77" r="3.5" fill="#80b7c9"/>
+<circle cx="413.97" cy="103.78" r="3.5" fill="#80b7c9"/>
+<circle cx="103.62" cy="216.63" r="3.5" fill="#80b7c9"/>
+<circle cx="136.6" cy="208.97" r="3.5" fill="#80b7c9"/>
+<circle cx="284.26" cy="149.76" r="3.5" fill="#80b7c9"/>
+<circle cx="377.88" cy="113.33" r="3.5" fill="#80b7c9"/>
+<circle cx="333.07" cy="139.8" r="3.5" fill="#80b7c9"/>
+<circle cx="419.09" cy="108.69" r="3.5" fill="#80b7c9"/>
+<circle cx="373.77" cy="122.11" r="3.5" fill="#80b7c9"/>
+<circle cx="163.09" cy="191.09" r="3.5" fill="#80b7c9"/>
+<circle cx="193.33" cy="187.69" r="3.5" fill="#80b7c9"/>
+<circle cx="364.15" cy="118.94" r="3.5" fill="#80b7c9"/>
+<circle cx="469.3" cy="86.63" r="3.5" fill="#80b7c9"/>
+<circle cx="325.89" cy="137.44" r="3.5" fill="#80b7c9"/>
+<circle cx="109.2" cy="209.73" r="3.5" fill="#80b7c9"/>
+<circle cx="327.74" cy="139.26" r="3.5" fill="#80b7c9"/>
+<circle cx="104.47" cy="221.48" r="3.5" fill="#80b7c9"/>
+<circle cx="364.03" cy="123.01" r="3.5" fill="#80b7c9"/>
+<circle cx="155.35" cy="205.79" r="3.5" fill="#80b7c9"/>
+<circle cx="123.68" cy="208.27" r="3.5" fill="#80b7c9"/>
+<circle cx="159.39" cy="200.22" r="3.5" fill="#80b7c9"/>
+<circle cx="469.23" cy="82.57" r="3.5" fill="#80b7c9"/>
+<circle cx="266.38" cy="169.38" r="3.5" fill="#80b7c9"/>
+<circle cx="393.01" cy="117.61" r="3.5" fill="#80b7c9"/>
+<circle cx="335.56" cy="141.78" r="3.5" fill="#80b7c9"/>
+<circle cx="144.46" cy="202.4" r="3.5" fill="#80b7c9"/>
+<circle cx="456" cy="92.63" r="3.5" fill="#80b7c9"/>
+<circle cx="205.22" cy="182.67" r="3.5" fill="#80b7c9"/>
+<circle cx="312.85" cy="143.78" r="3.5" fill="#80b7c9"/>
+<circle cx="360.21" cy="125.37" r="3.5" fill="#80b7c9"/>
+<circle cx="453.89" cy="89.83" r="3.5" fill="#80b7c9"/>
+<circle cx="145.74" cy="200.28" r="3.5" fill="#80b7c9"/>
+<circle cx="285.75" cy="151.29" r="3.5" fill="#80b7c9"/>
+<circle cx="245.17" cy="165.12" r="3.5" fill="#80b7c9"/>
+<path d="M445.27 202.69l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M198.44 84.86l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M123.18 88.89l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M442.24 175.85l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M399.57 130.78l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M166.49 95.83l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M148.38 140.74l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M431.93 186.33l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M310.67 190.13l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M340.55 111.87l6.5 6.5 -6.5 6.5 -6.5-6.5Z" fill="#ffac74" stroke="#0d1e30" stroke-width="1"/>
+<path d="M521 31L521 295" fill="none" stroke="#2c4152" stroke-width="1"/>
+
+<g transform="translate(565,0)"><text x="0" y="41" fill="#fff7e8" font-size="25" font-weight="700" >Mismatches found out of 10</text>
+<text x="0" y="93" fill="#bfd1df" font-size="20" font-weight="500" >Isolation Forest · raw readings</text>
+<text x="421" y="103" fill="#90b7d7" font-size="28" font-weight="700" text-anchor="end">5.08</text>
+<rect y="105" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="105" width="169.67" height="10" rx="5" fill="#90b7d7"/>
+<text x="0" y="164" fill="#bfd1df" font-size="20" font-weight="500" >Isolation Forest · inflow residuals</text>
+<text x="421" y="174" fill="#ffb272" font-size="28" font-weight="700" text-anchor="end">8.10</text>
+<rect y="176" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="176" width="270.54" height="10" rx="5" fill="#ffb272"/>
+<text x="0" y="235" fill="#bfd1df" font-size="20" font-weight="500" >Absolute inflow residual</text>
+<text x="421" y="245" fill="#74e9da" font-size="28" font-weight="700" text-anchor="end">8.72</text>
+<rect y="247" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="247" width="291.25" height="10" rx="5" fill="#74e9da"/>
+<text x="0" y="297" fill="#bfd1df" font-size="18" font-weight="500" >Mean across 50 synthetic runs</text>
+</g>
+</g>
+</svg>

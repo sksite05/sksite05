@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="318" viewBox="0 0 490 318" role="img" aria-labelledby="title desc">
+<title id="title">Well-test review • Synthetic data</title>
+<desc id="desc">Each method flags 10 tests. Mean number of changed records flagged in 50 runs. Raw readings with Isolation Forest, 5.08. Inflow residuals with Isolation Forest, 8.10. Absolute inflow residuals, 8.72.</desc>
+<rect width="100%" height="100%" rx="16" fill="#0d1e30"/>
+<g font-family="Arial, 'Liberation Sans', sans-serif">
+
+<g transform="translate(33,0)"><text x="0" y="41" fill="#fff7e8" font-size="25" font-weight="700" >Mismatches found out of 10</text>
+<text x="0" y="93" fill="#bfd1df" font-size="20" font-weight="500" >Isolation Forest · raw readings</text>
+<text x="421" y="103" fill="#90b7d7" font-size="28" font-weight="700" text-anchor="end">5.08</text>
+<rect y="105" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="105" width="169.67" height="10" rx="5" fill="#90b7d7"/>
+<text x="0" y="164" fill="#bfd1df" font-size="20" font-weight="500" >Isolation Forest · inflow residuals</text>
+<text x="421" y="174" fill="#ffb272" font-size="28" font-weight="700" text-anchor="end">8.10</text>
+<rect y="176" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="176" width="270.54" height="10" rx="5" fill="#ffb272"/>
+<text x="0" y="235" fill="#bfd1df" font-size="20" font-weight="500" >Absolute inflow residual</text>
+<text x="421" y="245" fill="#74e9da" font-size="28" font-weight="700" text-anchor="end">8.72</text>
+<rect y="247" width="334" height="10" rx="5" fill="#253f55"/>
+<rect y="247" width="291.25" height="10" rx="5" fill="#74e9da"/>
+<text x="0" y="297" fill="#bfd1df" font-size="18" font-weight="500" >Mean across 50 synthetic runs</text>
+</g>
+</g>
+</svg>
