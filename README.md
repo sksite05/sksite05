@@ -46,7 +46,7 @@ Built [**NAVIS**](https://github.com/sksite05/nodal_analysis_app), a nodal analy
   My research explores how AI can improve decision-making and operational efficiency in reservoir and production engineering.
 </p>
 
-## Football teams I support
+## Teams I Never Miss a Match For
 
 <picture>
   <source media="(max-width: 720px)" srcset="assets/football-mobile.svg">
