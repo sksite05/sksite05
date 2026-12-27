@@ -46,6 +46,13 @@ Built [**NAVIS**](https://github.com/sksite05/nodal_analysis_app), a nodal analy
   My research explores how AI can improve decision-making and operational efficiency in reservoir and production engineering.
 </p>
 
+## Football teams I support
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/football-mobile.svg">
+  <img src="assets/football.svg" width="100%" alt="Clubs I support: Paris Saint-Germain (PSG), FC Barcelona, Real Madrid and Bayern Munich. National teams: Argentina, Spain and France.">
+</picture>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/shashikant-kumar-77434a314/"><img src="assets/linkedin.svg" width="109" height="34" alt="Connect with Shashikant on LinkedIn"></a>
   <a href="https://www.instagram.com/_.shashikant.__/"><img src="assets/instagram.svg" width="119" height="34" alt="Shashikant on Instagram"></a>
